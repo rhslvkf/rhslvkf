@@ -24,6 +24,11 @@
 <a href="https://apps.apple.com/kr/app/id6838195880">App Store</a> · <a href="https://play.google.com/store/apps/details?id=com.fullmoon.keeperwanted">Google Play</a> · 토스 ‘등대지기 구함’ · <a href="https://keeperwanted.boreumdal.app/">소개</a> · <a href="https://www.youtube.com/watch?v=Eg-n4xolfn8">트레일러</a></td>
 </tr>
 <tr>
+<td width="72"><a href="https://sunbeamreef.boreumdal.app/"><img src="https://boreumdal.app/img/sunbeamreef.webp?v=2f1eeb64" width="64" alt="윤슬정원"></a></td>
+<td><b>윤슬정원 · Sunbeam Reef</b> <sup>출시 준비 중</sup><br>빛나는 조개를 톡톡 연주해 물고기를 초대하고, 물소리와 음악을 들으며 쉬어 가는 작은 수족관이에요. 96종의 친구에게 별명을 지어 주고 단짝이 되면 편지가 와요. 12개 섬으로 항해를 보내고 돌아온 친구가 가져온 장식으로 수조를 꾸며 보세요. 한국어·영어·일본어·중국어 번체를 지원해요.<br>
+iOS · Android 출시 예정 · <a href="https://sunbeamreef.boreumdal.app/">게임 소개</a> · <a href="https://sunbeamreef.boreumdal.app/support/">고객지원</a> · <a href="https://sunbeamreef.boreumdal.app/privacy/">개인정보 처리방침</a></td>
+</tr>
+<tr>
 <td width="72"><img src="https://boreumdal.app/img/chartquest.webp" width="64" alt=""></td>
 <td><b>차트퀘스트</b><br>종목도 날짜도 모르는 실제 주식 차트로 하는 매매 게임. 같은 차트로 친구에게 도전장을 보내고, 내 규칙대로 사고파는 마이봇 리그도 있어요.<br>
 <a href="https://apps.apple.com/kr/app/id6814542936">App Store</a> · <a href="https://play.google.com/store/apps/details?id=com.fullmoon.chartquest">Google Play</a> · <a href="https://chartquest.boreumdal.app/">소개</a></td>
