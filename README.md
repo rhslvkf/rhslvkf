@@ -10,7 +10,7 @@
 <table>
 <tr>
 <td width="72"><img src="https://boreumdal.app/img/keeperwanted.webp?v=132f57c2" width="64" alt=""></td>
-<td><b>수상한 등대지기 구함 · Keeper Wanted</b> <sup>NEW</sup><br>먼 바다 등대지기를 구합니다. 기간 1,000일, 계약금 100억 — 조건은 단 하나, 밤에 불을 끄지 말 것. 작살로 바다 괴물과 거대 보스를 막는 도트 방치형 디펜스예요. 계약을 마치면 다음 바다가 열려요 — 폭풍의 곶에서 붉은 달까지, 열 개의 바다. 2.0.0 에서는 조수가 진화하고 장비가 초월해요 — 기록이 날짜에 닿을 때마다 근속 수당도 받아요. 8개 언어.<br>
+<td><b>수상한 등대지기 구함 · Keeper Wanted</b><br>먼 바다 등대지기를 구합니다. 기간 1,000일, 계약금 100억 — 조건은 단 하나, 밤에 불을 끄지 말 것. 작살로 바다 괴물과 거대 보스를 막는 도트 방치형 디펜스예요. 계약을 마치면 다음 바다가 열려요 — 폭풍의 곶에서 붉은 달까지, 열 개의 바다. 2.0.0 에서는 조수가 진화하고 장비가 초월해요 — 기록이 날짜에 닿을 때마다 근속 수당도 받아요. 8개 언어.<br>
 <a href="https://apps.apple.com/kr/app/id6838195880">App Store</a> · <a href="https://play.google.com/store/apps/details?id=com.fullmoon.keeperwanted">Google Play</a> · 토스 ‘등대지기 구함’ · <a href="https://keeperwanted.boreumdal.app/">소개</a> · <a href="https://www.youtube.com/watch?v=Eg-n4xolfn8">트레일러</a></td>
 </tr>
 <tr>
@@ -25,7 +25,7 @@
 </tr>
 <tr>
 <td width="72"><a href="https://sunbeamreef.boreumdal.app/"><img src="https://boreumdal.app/img/sunbeamreef.webp?v=2f1eeb64" width="64" alt="윤슬정원"></a></td>
-<td><b>윤슬정원 · Sunbeam Reef</b> <sup>Google Play 출시</sup><br>빛나는 조개를 톡톡 연주해 물고기를 초대하고, 물소리와 음악을 들으며 쉬어 가는 작은 수족관이에요. 96종의 친구에게 별명을 지어 주고 단짝이 되면 편지가 와요. 12개 섬으로 항해를 보내고 돌아온 친구가 가져온 장식으로 수조를 꾸며 보세요. 한국어·영어·일본어·중국어 번체를 지원해요.<br>
+<td><b>윤슬정원 · Sunbeam Reef</b><br>빛나는 조개를 톡톡 연주해 물고기를 초대하고, 물소리와 음악을 들으며 쉬어 가는 작은 수족관이에요. 96종의 친구에게 별명을 지어 주고 단짝이 되면 편지가 와요. 12개 섬으로 항해를 보내고 돌아온 친구가 가져온 장식으로 수조를 꾸며 보세요. 한국어·영어·일본어·중국어 번체를 지원해요.<br>
 <a href="https://play.google.com/store/apps/details?id=com.fullmoon.sunbeamreef">Google Play</a> · iOS 준비 중 · <a href="https://sunbeamreef.boreumdal.app/">게임 소개</a> · <a href="https://sunbeamreef.boreumdal.app/support/">고객지원</a> · <a href="https://sunbeamreef.boreumdal.app/privacy/">개인정보 처리방침</a></td>
 </tr>
 <tr>
@@ -35,7 +35,7 @@
 </tr>
 <tr>
 <td width="72"><a href="https://mergemonster.boreumdal.app/"><img src="https://boreumdal.app/img/mergemonster.webp?v=d130e936" width="64" alt="합쳐라 몬스터"></a></td>
-<td><b>합쳐라 몬스터 · Merge Monster</b> <sup>NEW</sup><br>병에 몬스터를 떨어뜨리세요. 같은 몬스터끼리 닿으면 합쳐져 한 단계 진화하고, 합칠 때마다 위에 있는 보스에게 공격이 날아가요. 한 판은 1~2분, 작은 슬라임을 드래곤까지 키우며 8개 지역의 보스를 쓰러뜨리는 머지 퍼즐이에요. 8개 언어.<br>
+<td><b>합쳐라 몬스터 · Merge Monster</b><br>병에 몬스터를 떨어뜨리세요. 같은 몬스터끼리 닿으면 합쳐져 한 단계 진화하고, 합칠 때마다 위에 있는 보스에게 공격이 날아가요. 한 판은 1~2분, 작은 슬라임을 드래곤까지 키우며 8개 지역의 보스를 쓰러뜨리는 머지 퍼즐이에요. 8개 언어.<br>
 <a href="https://apps.apple.com/app/id6849820137">App Store</a> · <a href="https://play.google.com/store/apps/details?id=com.fullmoon.mergemonster">Google Play</a> · <a href="https://mergemonster.boreumdal.app/">소개</a> · <a href="https://boreumdal.app/media/mergemonster-trailer-2.mp4">트레일러</a></td>
 </tr>
 </table>
