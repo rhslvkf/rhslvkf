@@ -25,8 +25,8 @@
 </tr>
 <tr>
 <td width="72"><a href="https://sunbeamreef.boreumdal.app/"><img src="https://boreumdal.app/img/sunbeamreef.webp?v=2f1eeb64" width="64" alt="윤슬정원"></a></td>
-<td><b>윤슬정원 · Sunbeam Reef</b> <sup>출시 준비 중</sup><br>빛나는 조개를 톡톡 연주해 물고기를 초대하고, 물소리와 음악을 들으며 쉬어 가는 작은 수족관이에요. 96종의 친구에게 별명을 지어 주고 단짝이 되면 편지가 와요. 12개 섬으로 항해를 보내고 돌아온 친구가 가져온 장식으로 수조를 꾸며 보세요. 한국어·영어·일본어·중국어 번체를 지원해요.<br>
-iOS · Android 출시 예정 · <a href="https://sunbeamreef.boreumdal.app/">게임 소개</a> · <a href="https://sunbeamreef.boreumdal.app/support/">고객지원</a> · <a href="https://sunbeamreef.boreumdal.app/privacy/">개인정보 처리방침</a></td>
+<td><b>윤슬정원 · Sunbeam Reef</b> <sup>Google Play 출시</sup><br>빛나는 조개를 톡톡 연주해 물고기를 초대하고, 물소리와 음악을 들으며 쉬어 가는 작은 수족관이에요. 96종의 친구에게 별명을 지어 주고 단짝이 되면 편지가 와요. 12개 섬으로 항해를 보내고 돌아온 친구가 가져온 장식으로 수조를 꾸며 보세요. 한국어·영어·일본어·중국어 번체를 지원해요.<br>
+<a href="https://play.google.com/store/apps/details?id=com.fullmoon.sunbeamreef">Google Play</a> · iOS 준비 중 · <a href="https://sunbeamreef.boreumdal.app/">게임 소개</a> · <a href="https://sunbeamreef.boreumdal.app/support/">고객지원</a> · <a href="https://sunbeamreef.boreumdal.app/privacy/">개인정보 처리방침</a></td>
 </tr>
 <tr>
 <td width="72"><img src="https://boreumdal.app/img/chartquest.webp" width="64" alt=""></td>
