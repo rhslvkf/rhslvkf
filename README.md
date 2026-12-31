@@ -16,7 +16,7 @@
 <tr>
 <td width="72"><a href="https://pearltides.boreumdal.app/"><img src="https://boreumdal.app/img/pearltides.webp?v=8715ef39" width="64" alt="산호뜰"></a></td>
 <td><b>산호뜰 · Pearl Tides</b><br>모래 위에 길을 그리면 소라집이 들어서고, 갓 놓은 나무다리 위로 농게가 걸어와요. 마을을 꾸미며 51종의 바다 손님을 만나고, 조개등이 켜지는 저녁 풍경을 영상으로 남겨 보세요. 8개 언어를 지원해요.<br>
-iOS · Android 출시 준비 중 · <a href="https://pearltides.boreumdal.app/">게임 소개 · 마을 꾸미기</a> · <a href="https://boreumdal.app/media/pearltides-trailer.mp4">트레일러</a> · <a href="https://pearltides.boreumdal.app/support/">고객지원</a> · <a href="https://pearltides.boreumdal.app/privacy/">개인정보 처리방침</a></td>
+<a href="https://play.google.com/store/apps/details?id=games.pearltides.coral">Google Play</a> · iOS 준비 중 · <a href="https://pearltides.boreumdal.app/">게임 소개 · 마을 꾸미기</a> · <a href="https://boreumdal.app/media/pearltides-trailer.mp4">트레일러</a> · <a href="https://pearltides.boreumdal.app/support/">고객지원</a> · <a href="https://pearltides.boreumdal.app/privacy/">개인정보 처리방침</a></td>
 </tr>
 <tr>
 <td width="72"><img src="https://boreumdal.app/img/chartquest.webp" width="64" alt=""></td>
